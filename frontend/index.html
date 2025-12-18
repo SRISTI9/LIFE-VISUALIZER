@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Life Visualizer</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- CSS Files -->
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/layout.css">
+  <link rel="stylesheet" href="styles/animations.css">
+</head>
+
+<body>
+
+  <!-- 🔥 VIDEO BACKGROUND -->
+  <video id="bgVideo" autoplay muted loop playsinline>
+    <!-- default fallback video -->
+    <source src="assets/video/bg.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- 🌫️ DARK OVERLAY -->
+  <div class="overlay"></div>
+
+  <!-- 🌙 APP UI -->
+  <div class="app">
+
+    <!-- INPUT SCREEN -->
+    <section class="screen active" id="inputScreen">
+      <h1 class="title">Life Visualizer</h1>
+      <p class="tagline">Turn your life moments into calm, living visuals ✨</p>
+
+      <textarea placeholder="Tell us a moment from your life..."></textarea>
+
+      <button id="visualizeBtn">Visualize ✨</button>
+    </section>
+
+    <!-- VISUALIZATION SCREEN -->
+    <section class="screen" id="visualScreen">
+      <div id="moodText" class="mood-text"></div>
+      <button id="backBtn" class="back-btn">← Go Back</button>
+    </section>
+
+  </div> <!-- ✅ app CLOSED -->
+
+  <!-- JS -->
+  <script src="scripts/ui.js"></script>
+
+</body>
+</html>

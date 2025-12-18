@@ -1,0 +1,57 @@
+#animationContainer {
+  width: 200px;
+  height: 200px;
+  margin: auto;
+}
+
+.character {
+  width: 150px;
+  height: 200px;
+  background-repeat: no-repeat;
+  animation-timing-function: steps(6);
+  animation-iteration-count: infinite;
+}
+
+/* RUNNING */
+.running {
+  background-image: url("../assets/sprites/running.png");
+  animation: run 1s steps(6) infinite;
+}
+
+/* WALKING */
+.walking {
+  background-image: url("../assets/sprites/walking.png");
+  animation: walk 1.2s steps(6) infinite;
+}
+
+/* SLEEPING */
+.sleeping {
+  background-image: url("../assets/sprites/sleeping.png");
+  animation: sleep 2s steps(4) infinite;
+}
+
+/* IDLE */
+.idle {
+  background-image: url("../assets/sprites/idle.png");
+  animation: idle 1.5s steps(4) infinite;
+}
+
+@keyframes run {
+  from { background-position: 0 0; }
+  to { background-position: -900px 0; }
+}
+
+@keyframes walk {
+  from { background-position: 0 0; }
+  to { background-position: -900px 0; }
+}
+
+@keyframes sleep {
+  from { background-position: 0 0; }
+  to { background-position: -600px 0; }
+}
+
+@keyframes idle {
+  from { background-position: 0 0; }
+  to { background-position: -600px 0; }
+}
